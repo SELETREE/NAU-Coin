@@ -1,3 +1,5 @@
+<img src="LOGO.png" width="300" alt="NAU Logo">
+
 # New Gold (NAU)
 
 **EXPERIMENTAL TESTNET:** not audited. Coins have no value and will not carry over to any launch.
