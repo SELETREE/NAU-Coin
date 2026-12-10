@@ -2,6 +2,8 @@
 
 **EXPERIMENTAL TESTNET:** not audited. Coins have no value and will not carry over to any launch.
 
+**Testnet status:** 117 test blocks (146.25 test NAU) mined on a single computer. Not independently verified. Test coins have no value and will not carry over.
+
 NAU is a proof-of-work coin with no premine and no admin keys, built on the same code as NHC with new money rules.
 
 ## Rules
