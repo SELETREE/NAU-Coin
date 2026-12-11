@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAU (New Gold) - experimental CPU-mined coin testnet</title>
+<meta name="description" content="NAU (New Gold) is an open-source, CPU-mined proof-of-work coin with 21M max supply, 15-second blocks, no premine and no admin keys. Experimental testnet; coins have no value.">
+<style>
+:root{--bg:#14110A;--card:#1f1a0e;--text:#f4efe2;--muted:#b9b09a;--gold:#F5C451;--line:#3a3117}
+@media (prefers-color-scheme: light){:root{--bg:#fbf7ec;--card:#fff;--text:#1c1708;--muted:#5d5540;--gold:#8a6200;--line:#e3d9bb}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 60px}
+header{text-align:center;padding:24px 0 8px}
+h1{margin:16px 0 4px;font-size:2.2rem;letter-spacing:.5px}
+h2{margin:36px 0 10px;font-size:1.35rem;color:var(--gold)}
+.tag{color:var(--muted);margin:0}
+.warn{border:2px solid var(--gold);background:var(--card);border-radius:10px;padding:14px 18px;margin:26px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden}
+td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--muted);width:38%}
+tr:last-child td{border-bottom:0}
+.btn{display:inline-block;margin:6px 8px 6px 0;padding:10px 18px;border-radius:8px;background:var(--gold);color:#14110A;font-weight:700;text-decoration:none}
+.btn.alt{background:transparent;color:var(--gold);border:2px solid var(--gold)}
+a{color:var(--gold)}
+code{background:var(--card);padding:2px 6px;border-radius:5px}
+footer{margin-top:44px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg width="120" height="120" viewBox="0 0 420 420" role="img" aria-label="NAU gold coin logo">
+<circle cx="210" cy="210" r="196" fill="#F5C451"/>
+<circle cx="210" cy="210" r="168" fill="none" stroke="#14110A" stroke-width="10"/>
+<polygon points="210,92 312,151 312,269 210,328 108,269 108,151" fill="none" stroke="#14110A" stroke-width="12" stroke-linejoin="round"/>
+<text x="210" y="238" text-anchor="middle" font-family="system-ui,sans-serif" font-size="80" font-weight="700" fill="#14110A">NAU</text>
+</svg>
+<h1>NAU (New Gold)</h1>
+<p class="tag">An open-source coin you can mine with an ordinary computer.</p>
+</header>
+
+<div class="warn"><strong>Experimental testnet.</strong> The code is not audited and the coins have no value. Test coins will not carry over to any future launch. NAU is not an investment and nothing here is for sale.</div>
+
+<h2>What it is</h2>
+<p>NAU is a proof-of-work cryptocurrency written in Python. Anyone can read the code, run a node and mine with a normal CPU. There is no premine and no admin key: the rules are enforced by the software every node runs.</p>
+
+<h2>The rules</h2>
+<table>
+<tr><td>Maximum supply</td><td>21,000,000 NAU</td></tr>
+<tr><td>Block reward</td><td>1.25 NAU, halving every 8,400,000 blocks (about 4 years)</td></tr>
+<tr><td>Block time</td><td>15 seconds, difficulty adjusts every block</td></tr>
+<tr><td>Mining</td><td>Argon2id (16 MiB), CPU</td></tr>
+<tr><td>Minimum fee</td><td>0.0001 NAU</td></tr>
+<tr><td>Premine</td><td>None</td></tr>
+<tr><td>Licence</td><td>MIT-0, free to use and change</td></tr>
+</table>
+
+<h2>Try it (Windows)</h2>
+<ol>
+<li>Install Python 3.10 or newer from python.org and tick "Add python.exe to PATH".</li>
+<li>Download the code and unzip it.</li>
+<li>Double-click <code>start-mining.bat</code>. It creates a wallet and starts mining.</li>
+</ol>
+<p><a class="btn" href="https://github.com/SELETREE/NAU-Coin/archive/refs/heads/main.zip">Download</a>
+<a class="btn alt" href="https://github.com/SELETREE/NAU-Coin">Source code</a>
+<a class="btn alt" href="https://bitcointalk.org/index.php?topic=5602343.0">Discussion</a></p>
+<p>Write down your wallet passphrase. It cannot be recovered, and nobody should ever ask you for it or for your <code>wallet.pem</code> file.</p>
+
+<h2>Known limits</h2>
+<p>No security audit, weak denial-of-service protection, and a small network is easy to attack. Mining uses one thread, and Argon2id raises the cost of GPUs and ASICs but does not rule them out. There is no shared public node yet, so each miner currently runs a separate chain.</p>
+
+<h2>Help wanted</h2>
+<p>Testers, bug reports and code review are welcome on GitHub or in the Bitcointalk thread.</p>
+
+<footer>NAU is an experiment, not financial advice. Never send money to anyone claiming to sell or list NAU.</footer>
+</main>
+</body>
+</html>
